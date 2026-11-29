@@ -1,0 +1,12 @@
+fpx_input/
+fpx_extracted/
+*.FPX
+*.fpx
+*.jpg
+*.jpeg
+*.png
+*.wav
+*.bin
+fpx_metadata_report.txt
+__pycache__/
+*.py[cod]
